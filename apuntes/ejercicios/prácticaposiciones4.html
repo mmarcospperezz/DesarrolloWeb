@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Posiciones Position Fixed</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: white;
+            height: 2000px;
+        }
+
+        .header-menu {
+            background-color: #38b44a; /* Verde */
+            color: white;
+            text-align: center;
+            padding: 10px 0;
+            font-size: 1.2em;
+            
+            position: fixed; 
+            top: 0; 
+            left: 0; 
+            width: 100%; 
+            z-index: 1000;
+        }
+
+        .content-box {
+            background-color: #00ffff; 
+            padding: 20px;
+            margin: 20px auto; 
+            width: 90%; 
+            box-sizing: border-box;
+            min-height: 250px;
+        }
+
+        .content-box:first-of-type {
+            margin-top: 55px;
+        }
+
+        .content-box p {
+            margin: 0;
+            line-height: 1.5;
+            color: green; 
+        }
+
+        #second-box p {
+             color: black;
+        }
+    </style>
+</head>
+<body>
+
+    <h1 class="header-menu">Este es el menu</h1>
+
+    <div class="content-box">
+        <p>
+            Lorem ipsum dolor sit amet consectetur adipiscing elit. Optio sint magnam ea, audit aut vel minima, facilis quam eos explicabo architecto odio, expedita enteri quaerat dolors sontad. Aspernatur repellelatas officis minas delitis vel quas, comptempor amet autume secundus tempus quibusdam, autum sapit. Molestias maxima aspernatur varo iberi dolor vitae voluptatum placeti obcaecati in quas reici endi ipsam assumenda a nemo repudiandae, quibusdam natum compta deserun et pellicated exatun. Ipsat, ipsam sate sint umt quas aut, quas placita dacint?
+        </p>
+    </div>
+
+    <div class="content-box" id="second-box">
+        <p>
+            Lorem ipsum dolor sit amet consectetur adipiscing elit. Ipsa odio inventare, maxime temporibus dolorum calde ullam assumenda explicabo, consequuntur facere assumendas voluptatem nam neque fuglat eu corporis, distinctio vita.
+        </p>
+    </div>
+    
+    <div class="content-box" style="min-height: 800px;">
+        <p style="color: black;">Espacio adicional para hacer scroll y probar el menú fijo.</p>
+    </div>
+
+</body>
+</html>
